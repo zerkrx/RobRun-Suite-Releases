@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0E14"/>
+      <stop offset="55%" stop-color="#111824"/>
+      <stop offset="100%" stop-color="#0D1518"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171E2C"/>
+      <stop offset="100%" stop-color="#101520"/>
+    </linearGradient>
+    <linearGradient id="goldArc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="greenArc" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#86EFAC"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="0.2" cy="0.5" r="0.45">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0.85" cy="0.25" r="0.4">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1200" height="360" rx="20" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="20" fill="url(#glowGreen)"/>
+  <rect width="1200" height="360" rx="20" fill="url(#glowAmber)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="19" fill="none" stroke="#252E40" stroke-width="2"/>
+
+  <!-- Subtle Blueprint Grid -->
+  <g stroke="#1E2736" stroke-width="1" opacity="0.45">
+    <line x1="60" y1="0" x2="60" y2="360"/>
+    <line x1="120" y1="0" x2="120" y2="360"/>
+    <line x1="180" y1="0" x2="180" y2="360"/>
+    <line x1="640" y1="0" x2="640" y2="360"/>
+    <line x1="700" y1="0" x2="700" y2="360"/>
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+  </g>
+
+  <!-- Brand Emblem -->
+  <g transform="translate(64, 92)">
+    <rect x="0" y="0" width="176" height="176" rx="40" fill="#131925" stroke="#2C374C" stroke-width="3"/>
+    <circle cx="88" cy="88" r="60" fill="none" stroke="#1E2534" stroke-width="12"/>
+    <circle cx="88" cy="88" r="42" fill="none" stroke="#1E2534" stroke-width="10"/>
+    <path d="M 88 28 A 60 60 0 1 1 36 118" fill="none" stroke="url(#goldArc)" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 88 46 A 42 42 0 1 1 60 120" fill="none" stroke="url(#greenArc)" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="88" cy="88" r="9" fill="#4ADE80"/>
+    <path d="M 88 88 L 88 66 M 88 88 L 106 98" stroke="#F8FAFC" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <rect x="272" y="84" width="152" height="28" rx="6" fill="#152B20" stroke="#22C55E" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="348" y="103" text-anchor="middle" font-size="12" font-weight="700" fill="#86EFAC" letter-spacing="1.2">100% EAC &amp; ToS SAFE</text>
+
+    <rect x="436" y="84" width="182" height="28" rx="6" fill="#2A2011" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="527" y="103" text-anchor="middle" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="0.8">NATIVE WIN32 OVERLAY</text>
+
+    <text x="272" y="164" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">RobRun Suite</text>
+    <text x="272" y="198" font-size="18" font-weight="500" fill="#CBD5E1">Timers, 3x2 Grow Room Builder, Collections, Looty Bay &amp; Shipments</text>
+
+    <!-- Bottom Highlight Strip -->
+    <g transform="translate(272, 224)">
+      <rect x="0" y="0" width="134" height="36" rx="8" fill="#161D2B" stroke="#2D374B"/>
+      <text x="67" y="23" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E2E8F0">Smart Auto-Timers</text>
+
+      <rect x="144" y="0" width="128" height="36" rx="8" fill="#161D2B" stroke="#2D374B"/>
+      <text x="208" y="23" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E2E8F0">Voice &amp; Hotkeys</text>
+
+      <rect x="282" y="0" width="138" height="36" rx="8" fill="#161D2B" stroke="#2D374B"/>
+      <text x="351" y="23" text-anchor="middle" font-size="12.5" font-weight="600" fill="#E2E8F0">Version Switcher</text>
+    </g>
+  </g>
+
+  <!-- Right Side Visual Mockup: HUD Overlay + Grow Table Preview -->
+  <g transform="translate(728, 38)" font-family="Segoe UI, Inter, Arial, sans-serif">
+    <!-- Floating HUD Card -->
+    <rect x="0" y="0" width="416" height="156" rx="14" fill="url(#cardGrad)" stroke="#2E3B52" stroke-width="1.5"/>
+    <rect x="0" y="0" width="416" height="36" rx="14" fill="#1A2333"/>
+    <rect x="0" y="22" width="416" height="14" fill="#1A2333"/>
+    <circle cx="20" cy="18" r="5" fill="#22C55E"/>
+    <text x="34" y="22" font-size="12" font-weight="700" fill="#F1F5F9">ROB RUN OVERLAY</text>
+    <rect x="336" y="8" width="66" height="20" rx="5" fill="#183225" stroke="#22C55E" stroke-opacity="0.6"/>
+    <text x="369" y="22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#86EFAC">SMART ON</text>
+
+    <!-- Timer Row 1 -->
+    <rect x="14" y="48" width="388" height="30" rx="7" fill="#121824" stroke="#242E42"/>
+    <circle cx="28" cy="63" r="4" fill="#22C55E"/>
+    <text x="40" y="67" font-size="12" font-weight="600" fill="#F1F5F9">Contraband Printers</text>
+    <text x="312" y="67" font-size="12.5" font-weight="700" fill="#4ADE80" font-family="Consolas, monospace">19:42</text>
+    <rect x="362" y="54" width="32" height="18" rx="4" fill="#203025" stroke="#22C55E" stroke-opacity="0.5"/>
+    <text x="378" y="67" text-anchor="middle" font-size="10" font-weight="700" fill="#86EFAC">ACT</text>
+
+    <!-- Timer Row 2 -->
+    <rect x="14" y="84" width="388" height="30" rx="7" fill="#121824" stroke="#242E42"/>
+    <circle cx="28" cy="99" r="4" fill="#F59E0B"/>
+    <text x="40" y="103" font-size="12" font-weight="600" fill="#F1F5F9">Grow Table #1 (Maxed)</text>
+    <text x="312" y="103" font-size="12.5" font-weight="700" fill="#FBBF24" font-family="Consolas, monospace">30:00</text>
+    <rect x="362" y="90" width="32" height="18" rx="4" fill="#2E2514" stroke="#F59E0B" stroke-opacity="0.55"/>
+    <text x="378" y="103" text-anchor="middle" font-size="10" font-weight="700" fill="#FDE68A">WAIT</text>
+
+    <!-- Timer Row 3 -->
+    <rect x="14" y="120" width="388" height="26" rx="6" fill="#121824" stroke="#242E42"/>
+    <circle cx="28" cy="133" r="4" fill="#38BDF8"/>
+    <text x="40" y="137" font-size="11.5" font-weight="600" fill="#CBD5E1">7-Day Wipe Countdown</text>
+    <text x="394" y="137" text-anchor="end" font-size="11.5" font-weight="700" fill="#7DD3FC" font-family="Consolas, monospace">4d 11h 28m</text>
+
+    <!-- Grow Room 3x2 Builder Mini Preview -->
+    <rect x="0" y="170" width="416" height="114" rx="14" fill="url(#cardGrad)" stroke="#2E3B52" stroke-width="1.5"/>
+    <text x="16" y="193" font-size="11.5" font-weight="700" fill="#86EFAC">GROW ROOM PLANNER  •  TABLE #1 (3x2 CLICK-SWAP)</text>
+    <text x="400" y="193" text-anchor="end" font-size="11.5" font-weight="700" fill="#FBBF24">$288K / hr</text>
+
+    <!-- 3x2 Slots -->
+    <g transform="translate(16, 204)">
+      <rect x="0" y="0" width="84" height="30" rx="6" fill="#162D22" stroke="#22C55E"/>
+      <text x="42" y="19" text-anchor="middle" font-size="10.5" font-weight="700" fill="#86EFAC">Uncommon</text>
+
+      <rect x="92" y="0" width="84" height="30" rx="6" fill="#231938" stroke="#A855F7"/>
+      <text x="134" y="19" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E9D5FF">Epic</text>
+
+      <rect x="184" y="0" width="84" height="30" rx="6" fill="#302310" stroke="#F59E0B"/>
+      <text x="226" y="19" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FDE68A">Legendary</text>
+
+      <rect x="0" y="36" width="84" height="30" rx="6" fill="#302310" stroke="#F59E0B"/>
+      <text x="42" y="55" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FDE68A">Legendary</text>
+
+      <rect x="92" y="36" width="84" height="30" rx="6" fill="#231938" stroke="#A855F7"/>
+      <text x="134" y="55" text-anchor="middle" font-size="10.5" font-weight="700" fill="#E9D5FF">Epic</text>
+
+      <rect x="184" y="36" width="84" height="30" rx="6" fill="#141A26" stroke="#334155" stroke-dasharray="4 3"/>
+      <text x="226" y="55" text-anchor="middle" font-size="10.5" font-weight="600" fill="#94A3B8">+ Click</text>
+
+      <!-- Per-Table Upgrade Pills -->
+      <rect x="282" y="0" width="102" height="19" rx="4" fill="#172B21" stroke="#22C55E" stroke-opacity="0.6"/>
+      <text x="333" y="13" text-anchor="middle" font-size="10" font-weight="700" fill="#86EFAC">FAN  -25% ON</text>
+
+      <rect x="282" y="23" width="102" height="19" rx="4" fill="#172B21" stroke="#22C55E" stroke-opacity="0.6"/>
+      <text x="333" y="36" text-anchor="middle" font-size="10" font-weight="700" fill="#86EFAC">PUMP -25% ON</text>
+
+      <rect x="282" y="46" width="102" height="19" rx="4" fill="#281F12" stroke="#F59E0B" stroke-opacity="0.6"/>
+      <text x="333" y="59" text-anchor="middle" font-size="10" font-weight="700" fill="#FDE68A">UV LAMP +20%</text>
+    </g>
+  </g>
+</svg>
