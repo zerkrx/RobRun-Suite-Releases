@@ -60,8 +60,8 @@
     <rect x="272" y="84" width="152" height="28" rx="6" fill="#152B20" stroke="#22C55E" stroke-opacity="0.55" stroke-width="1"/>
     <text x="348" y="103" text-anchor="middle" font-size="12" font-weight="700" fill="#86EFAC" letter-spacing="1.2">100% EAC &amp; ToS SAFE</text>
 
-    <rect x="436" y="84" width="182" height="28" rx="6" fill="#2A2011" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1"/>
-    <text x="527" y="103" text-anchor="middle" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="0.8">NATIVE WIN32 OVERLAY</text>
+    <rect x="436" y="84" width="214" height="28" rx="6" fill="#2A2011" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="543" y="103" text-anchor="middle" font-size="12" font-weight="700" fill="#FDE68A" letter-spacing="0.8">v4.6.0 • NATIVE WIN32 OVERLAY</text>
 
     <text x="272" y="164" font-size="50" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">RobRun Suite</text>
     <text x="272" y="198" font-size="18" font-weight="500" fill="#CBD5E1">Timers, 3x2 Grow Room Builder, Collections, Looty Bay &amp; Shipments</text>
