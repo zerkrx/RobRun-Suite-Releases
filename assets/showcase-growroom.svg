@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 490" width="1120" height="490">
+  <rect width="1120" height="490" rx="14" fill="#0B0E14" stroke="#2A3447" stroke-width="2"/>
+
+  <g font-family="Segoe UI, Inter, Arial, sans-serif">
+    <!-- LEFT PANEL: 1-to-1 Multi-Table Grow Room Builder -->
+    <g transform="translate(24, 24)">
+      <rect x="0" y="0" width="528" height="442" rx="12" fill="#121824" stroke="#2B364A"/>
+      <rect x="0" y="0" width="528" height="4" rx="2" fill="#22C55E"/>
+
+      <text x="20" y="34" font-size="15.5" font-weight="700" fill="#F8FAFC">1-to-1 Multi-Table Grow Room Builder</text>
+      <text x="20" y="54" font-size="11" fill="#94A3B8">Click any slot directly to cycle tiers (Empty -> Uncommon -> Epic -> Legendary) or paint.</text>
+
+      <!-- Table Switcher Row -->
+      <g transform="translate(20, 70)">
+        <rect x="0" y="0" width="94" height="28" rx="6" fill="#183324" stroke="#22C55E"/>
+        <text x="47" y="18" text-anchor="middle" font-size="11" font-weight="700" fill="#86EFAC">Table #1 (On)</text>
+        <rect x="102" y="0" width="88" height="28" rx="6" fill="#182030" stroke="#2C384E"/>
+        <text x="146" y="18" text-anchor="middle" font-size="11" font-weight="600" fill="#CBD5E1">Table #2</text>
+        <rect x="198" y="0" width="88" height="28" rx="6" fill="#182030" stroke="#2C384E"/>
+        <text x="242" y="18" text-anchor="middle" font-size="11" font-weight="600" fill="#CBD5E1">Table #3</text>
+        <rect x="294" y="0" width="88" height="28" rx="6" fill="#161C28" stroke="#263145"/>
+        <text x="338" y="18" text-anchor="middle" font-size="11" fill="#64748B">+ Add Table</text>
+      </g>
+
+      <!-- Brush Mode Strip -->
+      <text x="20" y="122" font-size="10.5" font-weight="700" fill="#94A3B8">CLICK BEHAVIOR:</text>
+      <rect x="122" y="106" width="128" height="24" rx="5" fill="#162D22" stroke="#22C55E" stroke-opacity="0.7"/>
+      <text x="186" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#86EFAC">Quick Swap Tiers</text>
+      <rect x="258" y="106" width="82" height="24" rx="5" fill="#171E2C" stroke="#2D374B"/>
+      <text x="299" y="122" text-anchor="middle" font-size="10.5" font-weight="600" fill="#86EFAC">Uncommon</text>
+      <rect x="346" y="106" width="66" height="24" rx="5" fill="#171E2C" stroke="#2D374B"/>
+      <text x="379" y="122" text-anchor="middle" font-size="10.5" font-weight="600" fill="#E9D5FF">Epic</text>
+      <rect x="418" y="106" width="90" height="24" rx="5" fill="#171E2C" stroke="#2D374B"/>
+      <text x="463" y="122" text-anchor="middle" font-size="10.5" font-weight="600" fill="#FDE68A">Legendary</text>
+
+      <!-- 3x2 Interactive Slots Grid -->
+      <g transform="translate(20, 144)">
+        <!-- Row 1 -->
+        <rect x="0" y="0" width="154" height="68" rx="8" fill="#162E22" stroke="#22C55E" stroke-width="1.5"/>
+        <text x="77" y="28" text-anchor="middle" font-size="12.5" font-weight="700" fill="#86EFAC">Slot 1 • Uncommon</text>
+        <text x="77" y="48" text-anchor="middle" font-size="10.5" fill="#CBD5E1">Click to swap -> Epic</text>
+
+        <rect x="166" y="0" width="154" height="68" rx="8" fill="#231938" stroke="#A855F7" stroke-width="1.5"/>
+        <text x="243" y="28" text-anchor="middle" font-size="12.5" font-weight="700" fill="#E9D5FF">Slot 2 • Epic</text>
+        <text x="243" y="48" text-anchor="middle" font-size="10.5" fill="#CBD5E1">$36,000 / harvest</text>
+
+        <rect x="332" y="0" width="154" height="68" rx="8" fill="#302310" stroke="#F59E0B" stroke-width="1.5"/>
+        <text x="409" y="28" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FDE68A">Slot 3 • Legendary</text>
+        <text x="409" y="48" text-anchor="middle" font-size="10.5" fill="#FDE68A">$62,000 / harvest</text>
+
+        <!-- Row 2 -->
+        <rect x="0" y="80" width="154" height="68" rx="8" fill="#302310" stroke="#F59E0B" stroke-width="1.5"/>
+        <text x="77" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FDE68A">Slot 4 • Legendary</text>
+        <text x="77" y="128" text-anchor="middle" font-size="10.5" fill="#FDE68A">$62,000 / harvest</text>
+
+        <rect x="166" y="80" width="154" height="68" rx="8" fill="#231938" stroke="#A855F7" stroke-width="1.5"/>
+        <text x="243" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#E9D5FF">Slot 5 • Epic</text>
+        <text x="243" y="128" text-anchor="middle" font-size="10.5" fill="#CBD5E1">$36,000 / harvest</text>
+
+        <rect x="332" y="80" width="154" height="68" rx="8" fill="#151B27" stroke="#3B4961" stroke-dasharray="5 4"/>
+        <text x="409" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#94A3B8">Slot 6 • Empty</text>
+        <text x="409" y="128" text-anchor="middle" font-size="10.5" fill="#64748B">Click to plant / R-Click clear</text>
+      </g>
+
+      <!-- Per-Table Upgrades + Live Yield Readout -->
+      <g transform="translate(20, 312)">
+        <rect x="0" y="0" width="156" height="34" rx="7" fill="#162D22" stroke="#22C55E"/>
+        <text x="78" y="21" text-anchor="middle" font-size="11.5" font-weight="700" fill="#86EFAC">Fan (-25% Speed) ON</text>
+
+        <rect x="166" y="0" width="156" height="34" rx="7" fill="#162D22" stroke="#22C55E"/>
+        <text x="244" y="21" text-anchor="middle" font-size="11.5" font-weight="700" fill="#86EFAC">Water Pump (-25%) ON</text>
+
+        <rect x="332" y="0" width="154" height="34" rx="7" fill="#2B2012" stroke="#F59E0B"/>
+        <text x="409" y="21" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FDE68A">UV Lamp (+20%) ON</text>
+
+        <rect x="0" y="46" width="486" height="64" rx="8" fill="#0F141F" stroke="#232D40"/>
+        <text x="16" y="72" font-size="12.5" font-weight="700" fill="#4ADE80">Table Yield: $288,000 / hr</text>
+        <text x="16" y="94" font-size="11" fill="#94A3B8">Cycle: 13:02  •  Room Total: $842,000 / hr  •  Blueprint ROI: 3 harvests</text>
+      </g>
+    </g>
+
+    <!-- RIGHT PANEL: Reorganized 6-Tab Settings & Version Manager -->
+    <g transform="translate(572, 24)">
+      <rect x="0" y="0" width="524" height="442" rx="12" fill="#121824" stroke="#2B364A"/>
+      <rect x="0" y="0" width="524" height="4" rx="2" fill="#38BDF8"/>
+
+      <text x="20" y="34" font-size="15.5" font-weight="700" fill="#F8FAFC">Overhauled 6-Tab Settings &amp; Version Updater</text>
+      <text x="20" y="54" font-size="11" fill="#94A3B8">Clean category navigation with locked GitHub release channel and full version rollback.</text>
+
+      <!-- 6 Category Tabs -->
+      <g transform="translate(20, 70)" font-size="11" font-weight="700">
+        <rect x="0" y="0" width="70" height="30" rx="6" fill="#182030" stroke="#2C384E"/>
+        <text x="35" y="19" text-anchor="middle" fill="#CBD5E1">General</text>
+
+        <rect x="76" y="0" width="70" height="30" rx="6" fill="#182030" stroke="#2C384E"/>
+        <text x="111" y="19" text-anchor="middle" fill="#CBD5E1">Overlay</text>
+
+        <rect x="152" y="0" width="74" height="30" rx="6" fill="#182030" stroke="#2C384E"/>
+        <text x="189" y="19" text-anchor="middle" fill="#CBD5E1">Hotkeys</text>
+
+        <rect x="232" y="0" width="62" height="30" rx="6" fill="#182030" stroke="#2C384E"/>
+        <text x="263" y="19" text-anchor="middle" fill="#CBD5E1">Voice</text>
+
+        <rect x="300" y="0" width="76" height="30" rx="6" fill="#162D22" stroke="#22C55E"/>
+        <text x="338" y="19" text-anchor="middle" fill="#86EFAC">Updater</text>
+
+        <rect x="382" y="0" width="102" height="30" rx="6" fill="#182030" stroke="#2C384E"/>
+        <text x="433" y="19" text-anchor="middle" fill="#CBD5E1">Patch Notes</text>
+      </g>
+
+      <!-- Updater Card Content -->
+      <g transform="translate(20, 114)">
+        <rect x="0" y="0" width="484" height="196" rx="9" fill="#0F141F" stroke="#253147"/>
+        <text x="16" y="26" font-size="13" font-weight="700" fill="#F8FAFC">Installed: v4.6.0  •  Channel: zerkrx/RobRun-Suite-Releases</text>
+        <text x="16" y="46" font-size="10.5" fill="#94A3B8">Locked to official Releases repository — no editable repo input exposed to end users.</text>
+
+        <rect x="16" y="64" width="136" height="34" rx="7" fill="#22C55E"/>
+        <text x="84" y="85" text-anchor="middle" font-size="11.5" font-weight="800" fill="#090E14">Check for Updates</text>
+
+        <rect x="160" y="64" width="176" height="34" rx="7" fill="#15293D" stroke="#38BDF8" stroke-opacity="0.6"/>
+        <text x="248" y="85" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7DD3FC">Switch Version / Rollback...</text>
+
+        <rect x="344" y="64" width="124" height="34" rx="7" fill="#182030" stroke="#334155"/>
+        <text x="406" y="85" text-anchor="middle" font-size="11.5" font-weight="600" fill="#E2E8F0">Open GitHub</text>
+
+        <!-- Toggle Rows -->
+        <rect x="16" y="112" width="452" height="32" rx="6" fill="#142B20" stroke="#22C55E" stroke-opacity="0.5"/>
+        <text x="28" y="132" font-size="11" font-weight="600" fill="#E2E8F0">Auto-Check GitHub Releases on Launch</text>
+        <circle cx="448" cy="128" r="8" fill="#4ADE80"/>
+
+        <rect x="16" y="152" width="452" height="32" rx="6" fill="#171E2C" stroke="#2D374B"/>
+        <text x="28" y="172" font-size="11" font-weight="600" fill="#CBD5E1">Pin Current Version (Pause launch nags on rollback)</text>
+        <circle cx="448" cy="168" r="8" fill="#475569"/>
+      </g>
+
+      <!-- SHA-256 & Clean Build Integrity Box -->
+      <g transform="translate(20, 322)">
+        <rect x="0" y="0" width="484" height="100" rx="9" fill="#0F141F" stroke="#253147"/>
+        <text x="16" y="26" font-size="12" font-weight="700" fill="#FBBF24">Local Binary Integrity &amp; Version Cache</text>
+        <text x="16" y="46" font-size="10.5" fill="#94A3B8">Pure .NET embedded resources, COM IShellLinkW startup, and HttpWebRequest SHA-256 streaming.</text>
+
+        <rect x="16" y="58" width="150" height="28" rx="6" fill="#182030" stroke="#334155"/>
+        <text x="91" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#E2E8F0">Verify Local SHA-256</text>
+
+        <rect x="174" y="58" width="142" height="28" rx="6" fill="#182030" stroke="#334155"/>
+        <text x="245" y="76" text-anchor="middle" font-size="11" font-weight="600" fill="#7DD3FC">Open Version Cache</text>
+
+        <rect x="324" y="58" width="144" height="28" rx="6" fill="#182030" stroke="#334155"/>
+        <text x="396" y="76" text-anchor="middle" font-size="11" font-weight="600" fill="#86EFAC">Open Releases Page</text>
+      </g>
+    </g>
+  </g>
+</svg>
