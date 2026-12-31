@@ -33,7 +33,7 @@
 
     <!-- Version Chip Next to Brand -->
     <rect x="166" y="23" width="60" height="24" rx="6" fill="#161D2B" stroke="#2D374B" stroke-width="1"/>
-    <text x="196" y="39" text-anchor="middle" font-size="11" font-weight="700" fill="#94A3B8">v4.6.0</text>
+    <text x="196" y="39" text-anchor="middle" font-size="11" font-weight="700" fill="#94A3B8">v4.6.1</text>
 
     <!-- Primary Nav Tabs -->
     <text x="272" y="40" font-size="13" font-weight="700" fill="#4ADE80">Timers</text>
@@ -223,6 +223,6 @@
     </g>
 
     <!-- Bottom Caption Strip -->
-    <text x="26" y="620" font-size="11" fill="#64748B">Desktop Hub v4.6.0  •  Click Minimize (—) to hide Hub to System Tray while the Overlay, Hotkeys &amp; Timers keep running.</text>
+    <text x="26" y="620" font-size="11" fill="#64748B">Desktop Hub v4.6.1  •  Click Minimize (—) to hide Hub to System Tray while the Overlay, Hotkeys &amp; Timers keep running.</text>
   </g>
 </svg>
