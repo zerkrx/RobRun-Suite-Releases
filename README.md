@@ -15,7 +15,7 @@
 
 ---
 
-## Live Application Showcase (`v5.0.0`)
+## Live Application Showcase (`v5.0.1`)
 
 ### 1. Frozen Single-File Shell &amp; Desktop Hub Workspace
 Clean 62px top header with **GitHub**, **Hide Overlay**, **Minimize (`—` hides Hub to System Tray)**, **Exit (`×` closes with confirmation)**, clickable version badge, and an integrated **7-Day Wipe Countdown** strip where **New Wipe** and **Wipe Time** work together seamlessly.
@@ -44,7 +44,7 @@ Click any slot directly in the multi-table **Grow Room Builder** to swap plant t
 
 ---
 
-## How the Frozen Shell + Live GitHub Updates Architecture Works (`v5.0.0`)
+## How the Frozen Shell + Live GitHub Updates Architecture Works (`v5.0.1`)
 
 Instead of recompiling and replacing `RobRunSuite.exe` on every game patch — which triggers fresh SmartScreen and Defender `!ml` flags on brand-new binaries — RobRun Suite separates native Windows capabilities from the Hub interface:
 
@@ -89,11 +89,11 @@ Instead of recompiling and replacing `RobRunSuite.exe` on every game patch — w
 
 ---
 
-## Built-In Web-Bundle Updater, Version Switcher &amp; Rollback (`v5.0.0`)
+## Built-In Web-Bundle Updater, Version Switcher &amp; Rollback (`v5.0.1`)
 
 Every release points strictly to `zerkrx/RobRun-Suite-Releases` under **Settings &rarr; Updater**:
 
-- **Zero-Binary Hot Updates:** Updating from `v5.0.0` to future `5.x` releases swaps only `%AppData%\RobRunSuite\web\`. Your **`RobRunSuite.exe` hash never changes**.
+- **Zero-Binary Hot Updates:** Updating from `v5.0.1` to future `5.x` releases swaps only `%AppData%\RobRunSuite\web\`. Your **`RobRunSuite.exe` hash never changes**.
 - **Switch Version / Downgrade:** Browse published versions directly inside **Settings &rarr; Updater**, verify SHA-256 automatically over HTTPS, and switch between older or newer Hub releases with one click and immediate live reload.
 - **Pin Current Version:** Enable **Pin Current Version** (automatically enabled when downgrading) so background update checks never force-upgrade you off a preferred release.
 - **Local Bundle Cache:** Verified **`RobRunSuite-Web-v*.zip`** bundles cache under `%AppData%\RobRunSuite\web-cache\` for instant offline switching.
@@ -102,7 +102,7 @@ Every release points strictly to `zerkrx/RobRun-Suite-Releases` under **Settings
 
 ## Windows Defender One-Time Whitelisting &amp; EAC Safety
 
-- **Why One Frozen Binary Solves `!ml` False Positives:** Previously, every app update compiled a brand-new unsigned `.exe` with a brand-new hash, resetting Microsoft Defender cloud reputation and triggering false-positive ML alerts (`Trojan:Win32/Wacatac.B!ml`). With the **`v5.0.0` Frozen Shell**, **`RobRunSuite.exe`** is built **once** and submitted **once** for global whitelisting via [Microsoft Security Intelligence (WDSI File Submission)](https://www.microsoft.com/en-us/wdsi/filesubmission) — future Hub updates never change the `.exe`.
+- **Why One Frozen Binary Solves `!ml` False Positives:** Previously, every app update compiled a brand-new unsigned `.exe` with a brand-new hash, resetting Microsoft Defender cloud reputation and triggering false-positive ML alerts (`Trojan:Win32/Wacatac.B!ml`). With the **`v5.0.1` Frozen Shell**, **`RobRunSuite.exe`** is built **once** and submitted **once** for global whitelisting via [Microsoft Security Intelligence (WDSI File Submission)](https://www.microsoft.com/en-us/wdsi/filesubmission) — future Hub updates never change the `.exe`.
 - **Strict Read-Only User-Space Design (EAC Safe):** **Zero** process memory reads (`OpenProcess` / `ReadProcessMemory`), **zero** DLL injection or DirectX/OpenGL hooks, **zero** `SetWindowsHookEx` / `GetAsyncKeyState` polling (standard OS `RegisterHotKey` only), and **zero** game file edits.
 
 ---
